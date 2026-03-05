@@ -1,0 +1,1 @@
+# Neural-Network-Solver-for-the-1D-Heat-Equation
